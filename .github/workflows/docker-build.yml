@@ -3,8 +3,9 @@ name: Docker build check
 on: [push]
 
 jobs:
-  build-backend:
+  build-images:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v6
       - run: docker build -t dental-backend-ci .
+      - run: docker build -t dental-frontend-ci ./frontend
