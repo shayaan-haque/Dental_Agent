@@ -1,0 +1,10 @@
+name: Docker build check
+
+on: [push]
+
+jobs:
+  build-backend:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: docker build -t dental-backend-ci .
