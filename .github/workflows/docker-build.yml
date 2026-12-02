@@ -21,4 +21,4 @@ jobs:
           python-version: "3.12"
       - run: python -m pip install -r requirements-dev.txt
       - run: python -m pytest -q tests/test_booking.py::test_booking_saved_and_retries_are_idempotent
-      - run: tests/test_booking.py::test_patient_cannot_book_overlapping_doctors
+      - run: python -m pytest tests/test_booking.py::test_patient_cannot_book_overlapping_doctors
